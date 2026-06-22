@@ -63,6 +63,7 @@ The MCP Defense knowledge base, organized around the five security pillars: **Id
 Defensive / auditing tooling:
 
 - [mcp-security-scanner](https://github.com/Aradkot/mcp-security-scanner) — static + light live-probe auditor for MCP configs and endpoints (this list's companion).
+- [Armorer Guard](https://github.com/ArmorerLabs/Armorer-Guard) — local Rust scanner and MCP proxy for runtime prompt-injection, credential-leakage, exfiltration, and risky tool-call detection before execution.
 - Secret scanners usable on MCP configs: gitleaks, trufflehog, detect-secrets.
 - SARIF-aware code scanning (GitHub Advanced Security) to surface scanner output in PRs.
 - Guardrail / policy layers for runtime injection defense (see [MCP Guardrails](https://defensemcp.com/mcp-guardrails)).
